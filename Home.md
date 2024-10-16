@@ -3,8 +3,16 @@
 ## Descripción
 La Universidad de Cádiz quiere gestionar de manera eficiente y alineada con la estrategia institucional todos los proyectos tecnológicos que se llevan a cabo en la universidad. La solución propuesta consiste en el desarrollo de un sistema web para la gestión anual de la cartera de proyectos TI en la Universidad de Cádiz.
 
+
 ## Roadmap del Proyecto
 El siguiente es el roadmap que marca los hitos y plazos del proyecto:
+
+| **Fecha**           | **Hito**                                      | **Descripción** |
+|---------------------|-----------------------------------------------|-----------------|
+| 17 de Octubre, 2024 | Entrega de Plan de proyecto                           | Inicio de la planificación, asignación de roles, y configuración del entorno. |
+| 9 de Enero, 2025| Entrega del proyecto y defensa obligatoria        | Entrega final |
+
+
 
 ## Periodicidad de las Reuniones
 Las reuniones regulares de equipo se realizarán de manera semanal:
