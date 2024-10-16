@@ -10,6 +10,5 @@ La Universidad de Cádiz quiere gestionar de manera eficiente y alineada con la 
 - Spring Framework 6
 - Vaadin 24
 
-> [!IMPORTANT]
-> Useful information that users should know, even when skimming content.
+
 
