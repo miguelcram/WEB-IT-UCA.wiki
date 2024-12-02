@@ -10,6 +10,7 @@ El siguiente es el roadmap que marca los hitos y plazos del proyecto:
 | **Fecha**           | **Hito**                                      | **Descripción** |
 |---------------------|-----------------------------------------------|-----------------|
 | 17 de Octubre, 2024 | Entrega de Plan de proyecto                           | Inicio de la planificación, asignación de roles, y configuración del entorno. |
+| 28 de Diciembre, 2024| Creación de proyectos y primeras clases        | Inicio de la implementación del proyecto y creación de las primeras clases y de la base de datos |
 | 9 de Enero, 2025| Entrega del proyecto y defensa obligatoria        | Entrega final |
 
 
