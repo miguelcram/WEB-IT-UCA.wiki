@@ -36,4 +36,4 @@ node -v
 ```
 
 > [!IMPORTANT]
-> Esta informacion puede ser modificada tras las proximas reuniones de equipo para asignacion y gestion del proyecto
+> Esta información puede ser modificada tras las próximas reuniones de equipo para asignación y gestión del proyecto
