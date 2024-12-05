@@ -26,7 +26,7 @@ Extrae el contenido del archivo ZIP descargado en una ubicación de tu elección
 ### Configurar las variables de entorno:
 Abre el Panel de Control y ve a Sistema y seguridad > Sistema > Configuración avanzada del sistema. Haz clic en el botón Variables de entorno. En la sección Variables del sistema, busca la variable Path y haz clic en Editar. Añade la ruta al directorio bin de Maven, por ejemplo, C:\Program Files\Apache\Maven\bin. Crea una nueva variable de entorno llamada MAVEN_HOME y establece su valor en la ruta donde instalaste Maven, por ejemplo, C:\Program Files\Apache\Maven.
 
-## Verificación:
+## Verificación
 Una vez terminado todo el proceso, abre la terminal o consola para asegurarte de que los siguientes comandos funcionan correctamente:
 
 ```terminal
