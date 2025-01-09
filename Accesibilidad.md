@@ -18,3 +18,19 @@ En nuestro proyecto, Lighthouse se ha utilizado para evaluar y optimizar los asp
 ![accesibilidad](https://github.com/user-attachments/assets/8c1c6908-faef-454b-adf6-be879314eea3)
 ![Imagen de WhatsApp 2025-01-09 a las 17 38 29_58e88358](https://github.com/user-attachments/assets/7983c6bb-4b80-4410-b169-e4d93d788ee3)
 ![Imagen de WhatsApp 2025-01-09 a las 17 38 29_63437d54](https://github.com/user-attachments/assets/03f4f0c2-fddc-46be-9cd2-a6a28927080d)
+
+
+
+## Para la accesibilidad visual también con diferentes problemas visuales nuestra pagina mantiene 
+
+
+![Captura de pantalla 2025-01-09 180634](https://github.com/user-attachments/assets/9199c1d5-de31-441f-b8f7-cba26af76031)
+![Captura de pantalla 2025-01-09 180729](https://github.com/user-attachments/assets/1533de57-1dc5-4998-9431-377c014b37db)
+
+
+## También permite accesibilidad en la pagina inicio para teléfonos
+
+![Captura de pantalla 2025-01-09 180851](https://github.com/user-attachments/assets/f6d562f3-445b-4524-8f75-58f69ea7851c)
+
+
+
