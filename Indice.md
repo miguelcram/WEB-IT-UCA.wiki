@@ -1,6 +1,6 @@
 # Índice de la Wiki
 
-Bienvenido a la wiki del proyecto **[Nombre de tu Proyecto]**. A continuación, encontrarás enlaces a las diferentes secciones de la wiki:
+Bienvenido a la wiki del proyecto WEB IT UCA. A continuación, encontrarás enlaces a las diferentes secciones de la wiki:
 
 ## Secciones principales
 - [Introducción](Introducción.md)
