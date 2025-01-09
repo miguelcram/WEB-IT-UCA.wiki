@@ -24,7 +24,7 @@ Node.js y npm: Como se utiliza Vaadin para la interfaz de usuario, es necesario 
     node -v
     npm -v
 
-Configuración de la base de datos
+##Configuración de la base de datos
 
     Crea una base de datos en MySQL llamada webituca o el nombre que prefieras. Puedes hacerlo ejecutando el siguiente comando en MySQL:
 
@@ -39,3 +39,41 @@ spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 spring.jpa.database-platform=org.hibernate.dialect.MySQL8Dialect
 
 Nota: Cambia your-username y your-password con tus datos reales de acceso a MySQL.
+
+##Clonar el repositorio
+
+Clona el repositorio de GitHub a tu máquina local:
+
+git clone https://github.com/usuario/repositorio.git
+cd repositorio
+
+Reemplaza usuario/repositorio con la URL correcta de tu repositorio en GitHub.
+Compilación y ejecución
+
+    Navega al directorio del proyecto y ejecuta Maven para descargar las dependencias:
+
+mvn clean install
+
+###Una vez completada la instalación de las dependencias, ejecuta la aplicación:
+
+    mvn spring-boot:run
+
+    Esto iniciará el servidor de la aplicación en http://localhost:8080 por defecto.
+
+##Configuración del Frontend (Vaadin)
+
+Durante la ejecución de la aplicación, si es la primera vez que la inicias, Vaadin se encargará de compilar y preparar los recursos frontend (JavaScript, CSS) automáticamente. Esto puede tardar unos minutos la primera vez.
+Acceso a la aplicación
+
+Una vez que la aplicación esté en funcionamiento, abre tu navegador y navega a:
+
+http://localhost:8080
+
+Inicia sesión con las credenciales predeterminadas o las que hayas configurado para probar la aplicación.
+Ejecutar pruebas
+
+Para ejecutar las pruebas automatizadas (unitarias, de integración, etc.), puedes usar el siguiente comando:
+
+mvn test
+
+Esto ejecutará las pruebas y generará un informe detallado de los resultados.
