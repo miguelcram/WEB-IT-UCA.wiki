@@ -13,6 +13,7 @@ Bienvenido a la wiki del proyecto **[Nombre de tu Proyecto]**. A continuación, 
 - [Arquitectura del Proyecto](Arquitectura_del_Proyecto.md)
 - [Base de Datos](Base_de_Datos.md)
 - [API](API.md)
+- [Requsitos](https://github.com/miguelcram/WEB-IT-UCA/wiki/Requisitos-funcionales-y-no-funcionales)
 
 ## Otros recursos
 - [Licencia](Licencia.md)
