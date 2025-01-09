@@ -8,16 +8,9 @@ Bienvenido a la wiki del proyecto **[Nombre de tu Proyecto]**. A continuación, 
 - [Casos de uso](https://github.com/miguelcram/WEB-IT-UCA/wiki/Casos-de-uso)
 
 ## Documentación Técnica
-- [Arquitectura del Proyecto](Arquitectura_del_Proyecto.md)
-- [Base de Datos](Base_de_Datos.md)
-- [API](API.md)
+
+
+- [Accesibilidad](https://github.com/miguelcram/WEB-IT-UCA/wiki/Accesibilidad)
 - [Requsitos](https://github.com/miguelcram/WEB-IT-UCA/wiki/Requisitos-funcionales-y-no-funcionales)
 
-## Otros recursos
-- [Licencia](Licencia.md)
-- [Créditos](Créditos.md)
-- [Changelog](Changelog.md)
 
-## Enlaces externos
-- [Repositorio en GitHub](https://github.com/usuario/repositorio)
-- [SonarQube](http://localhost:9000)
