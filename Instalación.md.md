@@ -40,7 +40,7 @@ spring.jpa.database-platform=org.hibernate.dialect.MySQL8Dialect
 
 Nota: Cambia your-username y your-password con tus datos reales de acceso a MySQL.
 
-##Clonar el repositorio
+## Clonar el repositorio
 
 Clona el repositorio de GitHub a tu máquina local:
 
@@ -55,13 +55,13 @@ Compilación y ejecución
 mvn clean install
 
 
-###Una vez completada la instalación de las dependencias, ejecuta la aplicación:
+### Una vez completada la instalación de las dependencias, ejecuta la aplicación:
 
     mvn spring-boot:run
 
     Esto iniciará el servidor de la aplicación en http://localhost:8080 por defecto.
 
-##Configuración del Frontend (Vaadin)
+## Configuración del Frontend (Vaadin)
 
 Durante la ejecución de la aplicación, si es la primera vez que la inicias, Vaadin se encargará de compilar y preparar los recursos frontend (JavaScript, CSS) automáticamente. Esto puede tardar unos minutos la primera vez.
 Acceso a la aplicación
