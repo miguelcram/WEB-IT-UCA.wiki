@@ -4,7 +4,7 @@ Bienvenido a la wiki del proyecto **[Nombre de tu Proyecto]**. A continuación, 
 
 ## Secciones principales
 - [Introducción](Introducción.md)
-- [Instalación](Instalación.md)
+- [Instalación](https://github.com/miguelcram/WEB-IT-UCA/wiki/Instalaci%C3%B3n)
 - [Casos de uso](https://github.com/miguelcram/WEB-IT-UCA/wiki/Casos-de-uso)
 
 ## Documentación Técnica
