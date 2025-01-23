@@ -2,9 +2,13 @@
 
 ## 1. Diagrama de casos de uso
 
-### Diagrama cdu REGISTRO DE USUARIO
+### Diagrama CdU REGISTRO DE USUARIOS
 
 ![Imagen de WhatsApp 2025-01-23 a las 12 57 36_95603080](https://github.com/user-attachments/assets/20817606-e8bc-4e95-b096-5a6485307b11)
+
+### Diagrama CdU REGISTROS DE PROYECTOS
+
+![segunda](https://github.com/user-attachments/assets/bab7ad59-afe7-4b5b-ac35-9cfb9b8d89c4)
 
 
 ![Modelos de procesos BPMN del sistema](https://github.com/user-attachments/assets/bb5ef285-870c-4da9-a803-7728d386d978)
