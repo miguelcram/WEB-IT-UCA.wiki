@@ -12,11 +12,10 @@ Componentes del equipo:
 | Fernando Candón Berenguer | Programador, Product Owner, Diseñador de interfaz de usuario  |
 
 ## Entorno de desarrollo
-Se usa Java Development Kit (JDK). Con la versión del JDK 17+. El IDE es VSCode, debido a su alto uso y soporte en entornos reales y por la modularidad de sus extensiones. Añadidas las extensiones para trabajar con Spring Boot Initializr para crear proyectos de Spring Boot más fácilmente.
+Se usa Java Development Kit (JDK) con la versión del **JDK 17+**. El IDE es **Visual Studio Code**, debido a su alto uso y soporte en entornos reales y por la modularidad de sus extensiones. Tambien hemos añadido las extensiones para trabajar con **Spring Boot Initializr** para crear proyectos de Spring Boot más fácilmente.
 
-## Descargar Node.js:
-Necesario para gestionar Vaadin. Página de descarga: https://nodejs.org/en
-Instalar por defecto.
+### Instalacion de herramientas para el desarrolo:
+Para desarrolar la aplicacion web hemos seguido los siguientes pasos descritos en la pagina de instalacion: [Instalacion](https://github.com/miguelcram/WEB-IT-UCA/wiki/Instalación)
 ## Verificación
 Una vez terminado todo el proceso, abre la terminal o consola para asegurarte de que los siguientes comandos funcionan correctamente:
 
@@ -25,8 +24,6 @@ java -version
 mvn -version
 node -v
 ```
-
-- Para continuar con el resto de la instalacion, pasa a la siguiente pagina: [Instalacion](https://github.com/miguelcram/WEB-IT-UCA/wiki/Instalación)
 
 ## Secciones principales
 - [Introducción](Introducción)
