@@ -3,7 +3,7 @@
 Bienvenido a la wiki del proyecto WEB IT UCA. A continuación, encontrarás enlaces a las diferentes secciones de la wiki:
 
 ## Secciones principales
-- [Introducción](Introducción.md)
+- [Introducción](Introducción)
 - [Instalación](https://github.com/miguelcram/WEB-IT-UCA/wiki/Instalaci%C3%B3n)
 - [Casos de uso](https://github.com/miguelcram/WEB-IT-UCA/wiki/Casos-de-uso)
 
