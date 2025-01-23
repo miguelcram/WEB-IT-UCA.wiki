@@ -1,4 +1,4 @@
-# Índice de la Wiki
+# Inicio
 
 Bienvenido a la wiki del proyecto WEB IT UCA. A continuación, encontrarás enlaces a las diferentes secciones de la wiki:
 
