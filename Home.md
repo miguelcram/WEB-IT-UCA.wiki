@@ -9,12 +9,11 @@ Bienvenido a la wiki del proyecto WEB IT UCA. A continuación, encontrarás enla
  
 
 
-
 ## Documentación Técnica
 
 - [Requsitos](https://github.com/miguelcram/WEB-IT-UCA/wiki/Requisitos-funcionales-y-no-funcionales)
-- [Arquitectura del proyecto](https://github.com/miguelcram/WEB-IT-UCA/wiki/Arquitectura-del-Proyecto)
 - [Casos de uso](https://github.com/miguelcram/WEB-IT-UCA/wiki/Casos-de-uso)
+- [Arquitectura del proyecto](https://github.com/miguelcram/WEB-IT-UCA/wiki/Arquitectura-del-Proyecto)
 - [Accesibilidad](https://github.com/miguelcram/WEB-IT-UCA/wiki/Accesibilidad)
 
 
