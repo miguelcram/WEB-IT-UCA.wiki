@@ -13,7 +13,7 @@
 
 
 
-## 2. Diagramas de Arquitectura Física
+## 2. Diagramas BPMN
 
 ### Sistema Completo
 ![Modelos de procesos BPMN del sistema](https://github.com/user-attachments/assets/bb5ef285-870c-4da9-a803-7728d386d978)
@@ -21,6 +21,11 @@
 ### Registro de usuarios e inicio de sesión
 
 ![Diagram de diseño BPMN REGISTRO DE USUARIOS](https://github.com/user-attachments/assets/6438c7eb-dc06-4a11-9f2a-1363f9a88fca)
+
+### Registro de Proyectos
+
+![ter](https://github.com/user-attachments/assets/f3f4d2c1-1dfc-4bdc-9aab-40ef4666678d)
+
 
 ## 4. Diagramas de Datos UML
 
