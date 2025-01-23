@@ -13,7 +13,7 @@
 
 
 
-## 2. Diagramas BPMN
+## 2. Diagramas BPMN de Arquitectura Física
 
 ### Sistema Completo
 ![Modelos de procesos BPMN del sistema](https://github.com/user-attachments/assets/bb5ef285-870c-4da9-a803-7728d386d978)
