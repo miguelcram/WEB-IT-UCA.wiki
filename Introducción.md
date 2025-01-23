@@ -45,4 +45,4 @@ En esta wiki, encontrarás información detallada sobre la instalación, configu
 - [Instalación](Instalación.md)
 - [Guía de uso](Guía_de_uso.md)
 - [Contribuciones](Contribuciones.md)
-- [FAQ](FAQ.md)
+
