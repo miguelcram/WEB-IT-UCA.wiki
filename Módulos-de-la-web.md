@@ -1,6 +1,18 @@
 # Módulos de la web
 
-## 1. Diagrama de Casos de Uso
+
+## 1. Mocaps de Balsamic
+
+### Inicio
+![Inicio](https://github.com/user-attachments/assets/fee92242-50f2-4903-9540-385f6b6d6b98)
+### Creación Proyecto
+![Un proyecto](https://github.com/user-attachments/assets/3bd2ba9f-44a5-4311-bc84-aa6caa171ca9)
+### Login
+![Login basico](https://github.com/user-attachments/assets/d9b6cb7b-a33a-4c6a-8103-cde2abb7f9fc)
+### Detalle proyecto
+![Detalle proyectoS](https://github.com/user-attachments/assets/c5607616-2bca-4729-b86d-89c8d64ffc11)
+
+## 2. Diagrama de Casos de Uso
 
 ### Diagrama CDU REGISTRO DE USUARIOS
 
@@ -13,7 +25,7 @@
 
 
 
-## 2. Diagramas BPMN de Arquitectura Física
+## 3. Diagramas BPMN de Arquitectura Física
 
 ### Sistema Completo
 ![Modelos de procesos BPMN del sistema](https://github.com/user-attachments/assets/bb5ef285-870c-4da9-a803-7728d386d978)
