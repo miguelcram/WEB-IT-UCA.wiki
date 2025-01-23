@@ -1,8 +1,7 @@
 # Inicio
 
-Bienvenido a la wiki del proyecto WEB IT UCA. A continuación, encontrarás enlaces a las diferentes secciones de la wiki:
-
-Repositorio para trabajo web de gestión de propuestas de proyectos IT para la UCA. Trabajo que forma parte de las prácticas de la asignatura Ingeniería Web. 
+Bienvenido a la wiki del proyecto WEB IT UCA. 
+Este es el repositorio para trabajo web de gestión de propuestas de proyectos IT para la UCA. Trabajo que forma parte de las prácticas de la asignatura Ingeniería Web. 
 
 Componentes del equipo:
 
