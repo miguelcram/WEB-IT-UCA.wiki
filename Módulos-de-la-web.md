@@ -37,8 +37,3 @@
 
 ![registro proyecto](https://github.com/user-attachments/assets/ef208bf5-dc83-46b5-bb14-1e97881ba884)
 
-
-## 5. Presentación de proyectos
-
-
-
