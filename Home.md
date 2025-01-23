@@ -13,7 +13,7 @@ Bienvenido a la wiki del proyecto WEB IT UCA. A continuación, encontrarás enla
 
 - [Requsitos](https://github.com/miguelcram/WEB-IT-UCA/wiki/Requisitos-funcionales-y-no-funcionales)
 - [Casos de uso](https://github.com/miguelcram/WEB-IT-UCA/wiki/Casos-de-uso)
-- [Arquitectura del proyecto](https://github.com/miguelcram/WEB-IT-UCA/wiki/Arquitectura-del-Proyecto)
+- [Módulos de la Web](https://github.com/miguelcram/WEB-IT-UCA/wiki/M%C3%B3dulos-de-la-web)
 - [Accesibilidad](https://github.com/miguelcram/WEB-IT-UCA/wiki/Accesibilidad)
 
 
