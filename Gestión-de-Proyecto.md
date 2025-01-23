@@ -40,6 +40,12 @@ Las tareas se organizarán mediante GitHub Projects.
 Los conflictos se tratarán primero en las reuniones de equipo. Si no se resuelve, el Project Manager tomará la decisión final.
 Si un conflicto afecta al progreso del proyecto, se solicitará la intervención de un mediador externo.
 
+
+##  Definición del DONE:
+
+
+aqui meto la deifnision
+
 ## Herramientas Seleccionadas:
 Las herramientas que se utilizarán durante el desarrollo del proyecto son:
 
@@ -52,9 +58,6 @@ Las herramientas que se utilizarán durante el desarrollo del proyecto son:
     Entorno de Desarrollo: Visual Studio Code    
     Framework: Spring Framework 6 para el backend, Vaadin24 para el frontend
     Pruebas: JUnit
-
-> [!IMPORTANT]
-> Esta informacion puede ser modificada tras las proximas reuniones de equipo para asignacion y gestion del proyecto
 
 
 ## Requisitos de Tecnología
