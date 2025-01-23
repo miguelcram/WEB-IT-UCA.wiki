@@ -20,7 +20,7 @@ Puedes verificar si tienes Maven instalado  con:
   ```bash
   mvn -v
 
-MySQL 8.0.26 o superior: Este proyecto utiliza una base de datos MySQL. Asegúrate de tener MySQL instalado y en funcionamiento. Verifica la instalación con:
+- MySQL 8.0.26 o superior: Este proyecto utiliza una base de datos MySQL. Asegúrate de tener MySQL instalado y en funcionamiento. Verifica la instalación con:
 
 mysql --version
 
