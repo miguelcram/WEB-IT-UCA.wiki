@@ -29,6 +29,13 @@
 
 ## 4. Diagramas de Datos UML
 
+### Registro de usuarios e inicio de sesión
+
+![uml reg usus](https://github.com/user-attachments/assets/daaa6ac6-7a1c-4228-9ce8-11ce32a2793b)
+
+### Registro de Proyectos
+
+![registro proyecto](https://github.com/user-attachments/assets/ef208bf5-dc83-46b5-bb14-1e97881ba884)
 
 
 ## 5. Presentación de proyectos
