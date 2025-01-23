@@ -1,6 +1,11 @@
 # Módulos de la web
 
-## 1. Diagrama BPMN de las funcionalidades del sistema
+## 1. Diagrama de casos de uso
+
+### Diagrama cdu REGISTRO DE USUARIO
+
+![Imagen de WhatsApp 2025-01-23 a las 12 57 36_95603080](https://github.com/user-attachments/assets/20817606-e8bc-4e95-b096-5a6485307b11)
+
 
 ![Modelos de procesos BPMN del sistema](https://github.com/user-attachments/assets/bb5ef285-870c-4da9-a803-7728d386d978)
 
