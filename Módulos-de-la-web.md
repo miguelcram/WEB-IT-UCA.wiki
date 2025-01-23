@@ -1,12 +1,12 @@
 # Módulos de la web
 
-## 1. Diagrama de casos de uso
+## 1. Diagrama de Casos de Uso
 
-### Diagrama CdU REGISTRO DE USUARIOS
+### Diagrama CDU REGISTRO DE USUARIOS
 
 ![Imagen de WhatsApp 2025-01-23 a las 12 57 36_95603080](https://github.com/user-attachments/assets/20817606-e8bc-4e95-b096-5a6485307b11)
 
-### Diagrama CdU REGISTROS DE PROYECTOS
+### Diagrama CDU REGISTROS DE PROYECTOS
 
 ![segunda](https://github.com/user-attachments/assets/bab7ad59-afe7-4b5b-ac35-9cfb9b8d89c4)
 
