@@ -11,9 +11,14 @@ Antes de comenzar, asegúrate de tener los siguientes requisitos instalados:
   ```bash
   java -version
 
-Maven 3.8.1 o superior: Maven se utiliza para gestionar las dependencias del proyecto y para compilarlo. Puedes verificar si tienes Maven instalado con:
+- Maven 3.8.1 o superior:
+ Ve a la página de descargas de Maven: https://maven.apache.org/download.cgi Descarga el archivo binario ZIP de la última versión de Maven.
+Para instalar Maven, extrae el contenido del archivo ZIP descargado en una ubicación de tu elección, por ejemplo, C:\Program Files\Apache\Maven. 
 
-mvn -v
+Puedes verificar si tienes Maven instalado  con:
+
+  ```bash
+  mvn -v
 
 MySQL 8.0.26 o superior: Este proyecto utiliza una base de datos MySQL. Asegúrate de tener MySQL instalado y en funcionamiento. Verifica la instalación con:
 
