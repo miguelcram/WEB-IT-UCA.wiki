@@ -11,18 +11,15 @@ Antes de comenzar, asegúrate de tener los siguientes requisitos instalados:
   ```bash
   java -version
 
-- Maven 3.8.1 o superior:
- Ve a la página de descargas de Maven: https://maven.apache.org/download.cgi Descarga el archivo binario ZIP de la última versión de Maven.
-Para instalar Maven, extrae el contenido del archivo ZIP descargado en una ubicación de tu elección, por ejemplo, C:\Program Files\Apache\Maven. 
-
-Puedes verificar si tienes Maven instalado  con:
+- Maven 3.8.1 o superior: Ve a la página de descargas de Maven: https://maven.apache.org/download.cgi Descarga el archivo binario ZIP de la última versión de Maven. Para instalar Maven, extrae el contenido del archivo ZIP descargado en una ubicación de tu elección, por ejemplo, C:\Program Files\Apache\Maven. Puedes verificar si tienes Maven instalado  con:
 
   ```bash
   mvn -v
 
 - MySQL 8.0.26 o superior: Este proyecto utiliza una base de datos MySQL. Asegúrate de tener MySQL instalado y en funcionamiento. Verifica la instalación con:
 
-mysql --version
+  ```bash
+  mysql --version
 
 Node.js y npm: Como se utiliza Vaadin para la interfaz de usuario, es necesario tener Node.js y npm instalados. Puedes verificar si están instalados con:
 
