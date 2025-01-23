@@ -38,11 +38,3 @@ Para ejecutar y desarrollar **Web-IT-UCA**, asegúrate de tener los siguientes r
 - **MySQL 8.0.26** o cualquier versión compatible
 - Dependencias de Maven, gestionadas a través de [Apache Maven](https://maven.apache.org/)
 
-## Mapa de la wiki
-
-En esta wiki, encontrarás información detallada sobre la instalación, configuración, arquitectura y más. A continuación, te dejamos una lista con las secciones principales de la wiki para facilitar la navegación:
-
-- [Instalación](Instalación.md)
-- [Guía de uso](Guía_de_uso.md)
-- [Contribuciones](Contribuciones.md)
-
